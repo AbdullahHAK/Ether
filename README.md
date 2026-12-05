@@ -70,13 +70,16 @@ Reference: [Vite: Deploying a static site](https://vite.dev/guide/static-deploy.
 | Asset | Source | Notes |
 | --- | --- | --- |
 | `ether-hero.webp` | Supplied original artwork, *Luminous Vortex Halo Silhouette* | Converted from PNG to WebP. Aspect ratio unchanged. |
-| `ether-halo-detail.webp`, `ether-silhouette.webp`, `ether-light-trails.webp` | Crops of the same supplied artwork | Used for the Journal and Principles sections so every image shares one grade. |
+| `ether-halo-detail.webp` | Crop of the same supplied artwork | Atmospheric backdrop in the Principles section. |
+| `journal-attention.webp` | [Black desk lamp on brown wooden table](https://unsplash.com/photos/black-desk-lamp-on-brown-wooden-table-okUB5th8QtQ) by Beth Stevenson | [Unsplash License](https://unsplash.com/license). Recoloured into the ETHER palette. |
+| `journal-evening.webp` | [Table lamp turned on near bed](https://unsplash.com/photos/table-lamp-turned-on-near-bed-DE9MM2voqKc) by Jp Valery | [Unsplash License](https://unsplash.com/license). Recoloured into the ETHER palette. |
+| `journal-ritual.webp` | [Black ceramic teacup on table](https://unsplash.com/photos/black-ceramic-teacup-on-table-_S6eV1Uz5A8) by Ioann-Mark Kuznietsov | [Unsplash License](https://unsplash.com/license). Recoloured into the ETHER palette. |
 | Orbital graphics, card visuals, logo mark, waveform | Original SVG, written in code | No third-party artwork. |
 | General Sans (the only typeface) | [Fontshare](https://www.fontshare.com/fonts/general-sans) by Indian Type Foundry | ITF Free Font License: free for personal and commercial use. Served from the Fontshare CDN. |
 | UI icons | [Lucide](https://lucide.dev/) | ISC License |
 | Instagram, TikTok, YouTube, Spotify marks | [Simple Icons](https://simpleicons.org/) | CC0. The brand marks remain trademarks of their owners; follow each brand's guidelines. |
 
-No stock photography is used. Check the rights to the supplied hero artwork, and to any images you add later, before any commercial use.
+The three Journal photos come from Unsplash and are graded through a gradient map (shadows `#030908`, midtones forest and sage, highlights `#F0F3EF`) so they match the hero. Check the rights to the supplied hero artwork, and to any images you add later, before any commercial use.
 
 ## Disclaimer
 

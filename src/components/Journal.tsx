@@ -8,22 +8,25 @@ import { staggerChild, staggerParent } from './ui/Reveal'
 
 const base = import.meta.env.BASE_URL
 
-/** All journal imagery is cropped from the original ETHER artwork for a single, consistent grade. */
+/**
+ * Journal photography (Unsplash License — see README for credits), graded into
+ * the ETHER palette: forest-green shadows, sage midtones, silver highlights.
+ */
 const imagery: Record<JournalVisual, { src: string; alt: string; position: string }> = {
   attention: {
-    src: 'images/ether-halo-detail.webp',
-    alt: 'Streaks of silver light circling in a wide, luminous halo against a dark teal haze.',
-    position: '50% 55%',
+    src: 'images/journal-attention.webp',
+    alt: 'A single desk lamp lights a quiet, dark desk holding a closed laptop and a pair of glasses.',
+    position: '28% 50%',
   },
   evening: {
-    src: 'images/ether-silhouette.webp',
-    alt: 'The shoulders and neck of a figure in a pale sweatshirt, softly rim-lit in near darkness.',
-    position: '50% 40%',
+    src: 'images/journal-evening.webp',
+    alt: 'A small bedside lamp glows softly over a dark bedroom and gently rumpled sheets.',
+    position: '42% 50%',
   },
   ritual: {
-    src: 'images/ether-light-trails.webp',
-    alt: 'A close view of fine, curving trails of silver and pale green light.',
-    position: '50% 50%',
+    src: 'images/journal-ritual.webp',
+    alt: 'Steam rises from a dark ceramic cup set against soft window light.',
+    position: '20% 50%',
   },
 }
 
@@ -74,7 +77,7 @@ export function Journal() {
                       alt={img.alt}
                       loading="lazy"
                       decoding="async"
-                      className="h-full w-full object-cover saturate-[0.85] transition-transform duration-[1600ms] ease-[var(--ease-out)] group-hover:scale-[1.06]"
+                      className="h-full w-full object-cover transition-transform duration-[1600ms] ease-[var(--ease-out)] group-hover:scale-[1.06]"
                       style={{ objectPosition: img.position }}
                     />
                     <span
@@ -85,7 +88,7 @@ export function Journal() {
                       }}
                       aria-hidden="true"
                     />
-                    <span className="absolute left-5 top-5 rounded-full border border-line-strong bg-bg/40 px-3 py-1 text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-ink backdrop-blur-md">
+                    <span className="absolute left-5 top-5 rounded-full border border-line-strong bg-bg/60 px-3 py-1 text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-ink backdrop-blur-md">
                       {a.category}
                     </span>
                   </button>
