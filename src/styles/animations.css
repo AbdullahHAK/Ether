@@ -1,0 +1,35 @@
+/* ETHER — Keyframes. All decorative motion is disabled under prefers-reduced-motion. */
+@keyframes ether-orbit {
+  to { transform: rotate(360deg); }
+}
+@keyframes ether-orbit-reverse {
+  to { transform: rotate(-360deg); }
+}
+@keyframes ether-drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.85; }
+  50% { transform: translate3d(2%, -3%, 0) scale(1.06); opacity: 1; }
+}
+@keyframes ether-shimmer {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+@keyframes ether-scroll-cue {
+  0% { transform: translateY(-100%); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(220%); opacity: 0; }
+}
+
+.anim-orbit-slow { animation: ether-orbit 90s linear infinite; transform-origin: center; transform-box: fill-box; }
+.anim-orbit-mid { animation: ether-orbit-reverse 60s linear infinite; transform-origin: center; transform-box: fill-box; }
+.anim-drift { animation: ether-drift 18s var(--ease-in-out) infinite; }
+.anim-shimmer { animation: ether-shimmer 6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-orbit-slow,
+  .anim-orbit-mid,
+  .anim-drift,
+  .anim-shimmer,
+  .scroll-cue__line::after {
+    animation: none !important;
+  }
+}

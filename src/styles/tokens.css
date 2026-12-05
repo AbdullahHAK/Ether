@@ -1,0 +1,68 @@
+/* ==========================================================================
+   ETHER — Design tokens
+   Every color, radius, font and spacing value used by the site lives here.
+   ========================================================================== */
+:root {
+  /* Color — sampled to match the hero photograph's atmosphere */
+  --ether-bg: #061411;
+  --ether-bg-deep: #030908;
+  --ether-surface: #10231f;
+  --ether-elevated: #172d27;
+
+  --ether-ink: #f0f3ef;
+  --ether-ink-2: #b4c1ba;
+  --ether-muted: #84968d;
+
+  --ether-accent: #a8c7bb;
+  --ether-luminous: #b5d9d0;
+
+  --ether-line: rgba(220, 240, 230, 0.12);
+  --ether-line-strong: rgba(220, 240, 230, 0.22);
+  --ether-glow: rgba(168, 199, 187, 0.13);
+
+  /* Derived translucent tones (same hues, varied opacity only) */
+  --ether-glass: rgba(16, 35, 31, 0.42);
+  --ether-glass-strong: rgba(6, 20, 17, 0.72);
+  --ether-ink-faint: rgba(240, 243, 239, 0.06);
+
+  /* Typography */
+  --ether-font-sans: 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ether-font-serif: 'Instrument Serif', ui-serif, Georgia, 'Times New Roman', serif;
+
+  --text-eyebrow: 0.72rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: clamp(1.125rem, 1.05rem + 0.3vw, 1.3rem);
+  --text-h3: clamp(1.4rem, 1.2rem + 0.7vw, 1.85rem);
+  --text-h2: clamp(2.5rem, 1.6rem + 3.6vw, 4.75rem);
+  --text-display: clamp(3.1rem, 1.6rem + 6vw, 7rem);
+  --text-statement: clamp(2.2rem, 1.2rem + 4.4vw, 5.6rem);
+
+  --leading-tight: 0.98;
+  --leading-snug: 1.12;
+  --leading-body: 1.7;
+
+  --tracking-tight: -0.035em;
+  --tracking-display: -0.045em;
+  --tracking-eyebrow: 0.28em;
+
+  /* Spacing */
+  --gutter: clamp(1.25rem, 0.6rem + 3.2vw, 4rem);
+  --container: 1320px;
+  --section-y: clamp(6rem, 4rem + 9vw, 12rem);
+
+  /* Shape */
+  --radius-sm: 18px;
+  --radius-md: 22px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 220ms;
+  --dur-med: 480ms;
+  --dur-slow: 900ms;
+
+  --nav-h: 76px;
+}

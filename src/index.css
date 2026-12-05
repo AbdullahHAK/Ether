@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+@import './styles/tokens.css';
+@import './styles/globals.css';
+@import './styles/animations.css';
+
+/* Expose the ETHER tokens to Tailwind utilities (bg-bg, text-ink, border-line …). */
+@theme inline {
+  --color-bg: var(--ether-bg);
+  --color-bg-deep: var(--ether-bg-deep);
+  --color-surface: var(--ether-surface);
+  --color-elevated: var(--ether-elevated);
+  --color-ink: var(--ether-ink);
+  --color-ink-2: var(--ether-ink-2);
+  --color-muted: var(--ether-muted);
+  --color-accent: var(--ether-accent);
+  --color-luminous: var(--ether-luminous);
+  --color-line: var(--ether-line);
+  --color-line-strong: var(--ether-line-strong);
+  --color-glow: var(--ether-glow);
+
+  --font-sans: var(--ether-font-sans);
+  --font-serif: var(--ether-font-serif);
+
+  --radius-card: var(--radius-lg);
+  --radius-card-sm: var(--radius-sm);
+  --radius-card-md: var(--radius-md);
+}
