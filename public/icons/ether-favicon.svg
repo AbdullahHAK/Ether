@@ -1,30 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
   <title id="title">ETHER orbital mark</title>
+  <!--
+    Transparent ("hollow") favicon: only the orbit and its core are drawn.
+    Colours adapt to the browser theme so the mark stays visible on light and dark tab bars.
+  -->
+  <style>
+    .orbit { stroke: url(#orbit-light); }
+    .halo  { stroke: #10231F; opacity: 0.12; }
+    .core  { fill: url(#core-light); }
+    .moon  { fill: #10231F; }
+    @media (prefers-color-scheme: dark) {
+      .orbit { stroke: url(#orbit-dark); }
+      .halo  { stroke: #A8C7BB; opacity: 0.22; }
+      .core  { fill: url(#core-dark); }
+      .moon  { fill: #DDE7E1; }
+    }
+  </style>
   <defs>
-    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+    <!-- light browser UI: deep forest → sage -->
+    <linearGradient id="orbit-light" x1="20%" y1="15%" x2="85%" y2="90%">
       <stop offset="0" stop-color="#10231F"/>
-      <stop offset="1" stop-color="#030908"/>
+      <stop offset="0.55" stop-color="#2F5A4E"/>
+      <stop offset="1" stop-color="#5E8F80"/>
+    </linearGradient>
+    <radialGradient id="core-light" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#3D6B5E"/>
+      <stop offset="1" stop-color="#10231F"/>
     </radialGradient>
-    <linearGradient id="orbit" x1="20%" y1="15%" x2="85%" y2="90%">
+    <!-- dark browser UI: silver → sage (the hero halo) -->
+    <linearGradient id="orbit-dark" x1="20%" y1="15%" x2="85%" y2="90%">
       <stop offset="0" stop-color="#F0F3EF"/>
       <stop offset="0.48" stop-color="#B5D9D0"/>
       <stop offset="1" stop-color="#7FA99B"/>
     </linearGradient>
-    <radialGradient id="core" cx="35%" cy="30%" r="75%">
+    <radialGradient id="core-dark" cx="35%" cy="30%" r="75%">
       <stop offset="0" stop-color="#FFFFFF"/>
       <stop offset="1" stop-color="#A8C7BB"/>
     </radialGradient>
-    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
-  <rect width="128" height="128" fill="url(#bg)"/>
-  <circle cx="64" cy="64" r="42" fill="#A8C7BB" opacity="0.035"/>
-  <g transform="rotate(-24 64 64)" filter="url(#softGlow)">
-    <ellipse cx="64" cy="64" rx="41" ry="23" fill="none" stroke="#A8C7BB" stroke-width="13" opacity="0.14"/>
-    <ellipse cx="64" cy="64" rx="41" ry="23" fill="none" stroke="url(#orbit)" stroke-width="8" stroke-linecap="round"/>
+  <g transform="rotate(-24 64 64)">
+    <ellipse class="halo" cx="64" cy="64" rx="50" ry="28" fill="none" stroke-width="16"/>
+    <ellipse class="orbit" cx="64" cy="64" rx="50" ry="28" fill="none" stroke-width="10" stroke-linecap="round"/>
   </g>
-  <circle cx="64" cy="64" r="8" fill="url(#core)"/>
-  <circle cx="96" cy="44" r="3.5" fill="#DDE7E1"/>
+  <circle class="core" cx="64" cy="64" r="11"/>
+  <circle class="moon" cx="104" cy="38" r="5"/>
 </svg>
