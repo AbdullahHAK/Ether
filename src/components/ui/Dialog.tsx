@@ -108,7 +108,7 @@ export function Dialog({ open, onClose, title, hideTitle, eyebrow, children, siz
                 {eyebrow && <p className="eyebrow">{eyebrow}</p>}
                 <h2
                   id={titleId}
-                  className={hideTitle ? 'sr-only' : 'h-card mt-4 max-w-[26ch] !text-[clamp(1.6rem,1.2rem+1.6vw,2.4rem)] !leading-[1.08] !font-light'}
+                  className={hideTitle ? 'sr-only' : 'h-card mt-4 max-w-[26ch] !text-[clamp(1.6rem,1.2rem+1.6vw,2.4rem)] !leading-[1.08] !font-medium !tracking-[-0.03em]'}
                 >
                   {title}
                 </h2>

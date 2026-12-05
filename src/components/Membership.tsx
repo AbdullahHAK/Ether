@@ -27,7 +27,7 @@ export function Membership() {
           align="center"
           title={
             <>
-              Make room for <span className="serif-accent">yourself.</span>
+              Make room for <span className="accent-tone">yourself.</span>
             </>
           }
           lead="Begin with a few quiet minutes. Stay for as long as it helps."
@@ -149,7 +149,7 @@ function PlanCard({ plan, onPlus }: { plan: MembershipPlan; onPlus: () => void }
         />
       )}
       <div className="relative flex items-center justify-between gap-4">
-        <h3 className="text-[0.8rem] font-semibold uppercase tracking-[0.3em] text-ink">{plan.name}</h3>
+        <h3 className="text-[0.8rem] font-semibold uppercase tracking-[0.22em] text-ink">{plan.name}</h3>
         {featured && (
           <span className="rounded-full border border-luminous/40 bg-luminous/10 px-3 py-1 text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-luminous">
             Full library
@@ -159,9 +159,7 @@ function PlanCard({ plan, onPlus }: { plan: MembershipPlan; onPlus: () => void }
 
       <p className="relative mt-10 flex items-baseline gap-1.5">
         <span
-          className={`font-extralight tracking-[-0.05em] ${
-            plan.price === 'Custom' ? 'font-serif text-[3.4rem] italic !tracking-[-0.02em]' : 'text-[4rem]'
-          } leading-none ${featured ? 'text-silver' : 'text-ink'}`}
+          className={`text-[4rem] font-light leading-none tracking-[-0.05em] ${featured ? 'text-silver' : 'text-ink'}`}
         >
           {plan.price}
         </span>

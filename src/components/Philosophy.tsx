@@ -49,7 +49,7 @@ export function Philosophy() {
             <p className="eyebrow">01 — The Philosophy</p>
             <h2 id="philosophy-title" className="h-section mt-8 !text-[var(--text-statement)] !leading-[1]">
               The world is loud.{' '}
-              <span className="serif-accent block pt-2 text-[1.06em]">Your mind doesn&rsquo;t have to be.</span>
+              <span className="accent-tone block pt-1">Your mind doesn&rsquo;t have to be.</span>
             </h2>
           </Reveal>
 
@@ -59,7 +59,7 @@ export function Philosophy() {
                 Between constant notifications, endless expectations and everyday distractions, finding space
                 to think clearly has become increasingly important.
               </p>
-              <p className="mt-6 font-serif text-[1.65rem] italic leading-snug text-ink">
+              <p className="mt-6 text-[1.45rem] font-medium leading-snug tracking-[-0.02em] text-ink">
                 ETHER exists to make that space.
               </p>
             </div>

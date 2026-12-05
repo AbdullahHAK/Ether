@@ -66,7 +66,7 @@ export function BreathingExperience() {
           <p className="eyebrow">03 — The ETHER Reset</p>
           <h2 id="reset-title" className="h-section mt-8 !text-[clamp(2.5rem,1.6rem+2.9vw,4.4rem)]">
             Take a moment.{' '}
-            <span className="serif-accent block pt-1">Come back to yourself.</span>
+            <span className="accent-tone block pt-1">Come back to yourself.</span>
           </h2>
           <p className="lead mt-7 max-w-md">
             A one-minute paced-breathing exercise: four seconds in, four seconds out. Follow the light, or
@@ -207,14 +207,14 @@ export function BreathingExperience() {
                     animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                     exit={{ opacity: 0, y: -8, filter: 'blur(6px)' }}
                     transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-                    className="font-serif text-[clamp(1.9rem,1.3rem+2.4vw,3rem)] italic leading-none text-ink [text-shadow:0_2px_24px_rgba(3,9,8,0.65)]"
+                    className="text-[clamp(1.6rem,1.15rem+1.9vw,2.5rem)] font-medium leading-none tracking-[-0.035em] text-ink [text-shadow:0_2px_24px_rgba(3,9,8,0.65)]"
                   >
                     {centerLabel(status, phase)}
                   </motion.p>
                 </AnimatePresence>
-                <p className="mt-3 h-6 text-[0.72rem] font-semibold uppercase tracking-[0.3em] text-ink-2 tabular-nums">
+                <p className="mt-3 h-6 text-[0.72rem] font-semibold uppercase tracking-[0.22em] text-ink-2 tabular-nums">
                   {status === 'running' && (
-                    <span className="text-[1.05rem] tracking-[0.1em] text-ink">{phaseCount}</span>
+                    <span className="text-[1.05rem] font-medium tracking-[0.08em] text-ink">{phaseCount}</span>
                   )}
                   {status === 'idle' && '60 seconds'}
                   {status === 'paused' && `${formatTime(remainingSeconds)} left`}

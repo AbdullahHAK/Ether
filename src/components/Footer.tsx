@@ -83,7 +83,7 @@ export function Footer() {
 
         {/* Oversized wordmark — dissolving into the dark like the hero's light */}
         <p
-          className="pointer-events-none mt-20 select-none text-center text-[clamp(5rem,22vw,20rem)] font-extralight leading-[0.8] tracking-[0.12em] sm:mt-24"
+          className="pointer-events-none mt-20 select-none text-center text-[clamp(5rem,22vw,20rem)] font-light leading-[0.8] tracking-[0.12em] sm:mt-24"
           style={{
             background: 'linear-gradient(180deg, rgba(240,243,239,0.14) 0%, rgba(240,243,239,0) 85%)',
             WebkitBackgroundClip: 'text',

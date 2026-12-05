@@ -30,7 +30,8 @@ body {
   font-family: var(--ether-font-sans);
   font-size: var(--text-base);
   line-height: var(--leading-body);
-  font-weight: 400;
+  font-weight: var(--weight-regular);
+  font-feature-settings: 'ss01' 0, 'kern' 1;
   font-optical-sizing: auto;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -105,7 +106,7 @@ html {
   background: var(--ether-ink);
   color: var(--ether-bg);
   font-size: var(--text-sm);
-  font-weight: 600;
+  font-weight: var(--weight-medium);
   transform: translateY(-160%);
   transition: transform var(--dur-fast) var(--ease-out);
 }
@@ -136,7 +137,7 @@ html {
   align-items: center;
   gap: 0.85rem;
   font-size: var(--text-eyebrow);
-  font-weight: 600;
+  font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-eyebrow);
   text-transform: uppercase;
   color: var(--ether-accent);
@@ -155,7 +156,7 @@ html {
   font-size: var(--text-display);
   line-height: var(--leading-tight);
   letter-spacing: var(--tracking-display);
-  font-weight: 300;
+  font-weight: var(--weight-medium);
   margin: 0;
   text-wrap: balance;
 }
@@ -164,7 +165,7 @@ html {
   font-size: var(--text-h2);
   line-height: 1.02;
   letter-spacing: var(--tracking-tight);
-  font-weight: 300;
+  font-weight: var(--weight-medium);
   margin: 0;
   text-wrap: balance;
 }
@@ -172,18 +173,15 @@ html {
 .h-card {
   font-size: var(--text-h3);
   line-height: var(--leading-snug);
-  letter-spacing: -0.02em;
-  font-weight: 400;
+  letter-spacing: -0.022em;
+  font-weight: var(--weight-medium);
   margin: 0;
   text-wrap: balance;
 }
 
-.serif-accent {
-  font-family: var(--ether-font-serif);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.01em;
-  color: var(--ether-luminous);
+/* Two-tone headlines: contrast through colour, never through a second typeface or italics. */
+.accent-tone {
+  color: var(--ether-accent);
 }
 
 /* Silver gradient text — the halo's light rendered as type. */
@@ -212,7 +210,7 @@ html {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ether-muted);
-  font-weight: 600;
+  font-weight: var(--weight-semibold);
 }
 
 /* --------------------------------------------------------------------------
@@ -229,8 +227,8 @@ html {
   border-radius: var(--radius-pill);
   border: 1px solid transparent;
   font-size: 0.9375rem;
-  font-weight: 600;
-  letter-spacing: -0.005em;
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.005em;
   line-height: 1;
   white-space: nowrap;
   cursor: pointer;
@@ -289,7 +287,7 @@ html {
   gap: 0.5rem;
   padding: 0.35rem 0;
   font-size: 0.875rem;
-  font-weight: 600;
+  font-weight: var(--weight-medium);
   color: var(--ether-ink);
   background: none;
   border: 0;

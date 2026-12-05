@@ -40,7 +40,7 @@ export function Journal() {
             eyebrow="08 — The Journal"
             title={
               <>
-                Thoughts worth <span className="serif-accent">making space for.</span>
+                Thoughts worth <span className="accent-tone">making space for.</span>
               </>
             }
           />
@@ -139,7 +139,7 @@ function ArticleBody({ article }: { article: Article }) {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-bg" aria-hidden="true" />
       </div>
       <div className="mx-auto max-w-[38rem]">
-        <p className="mt-4 font-serif text-[1.45rem] italic leading-snug text-ink">{article.excerpt}</p>
+        <p className="mt-4 text-[1.3rem] font-medium leading-snug tracking-[-0.018em] text-ink">{article.excerpt}</p>
         <div className="mt-6 space-y-5">
           {article.body.map((para, i) =>
             para.startsWith('## ') ? (

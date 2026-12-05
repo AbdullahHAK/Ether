@@ -8,7 +8,7 @@ export const legalDocs: LegalDoc[] = [
     body: [
       'ETHER is a design concept presented as a portfolio website. This site has no accounts, no sign-up forms, no analytics and no advertising trackers.',
       'Nothing you do on this page — including the breathing exercise — is stored, sent or shared. The exercise runs entirely in your browser.',
-      'Fonts are loaded from Google Fonts, which may receive standard technical information (such as your IP address) when your browser requests them.',
+      'The General Sans typeface is loaded from Fontshare, which may receive standard technical information (such as your IP address) when your browser requests it.',
       'A full privacy policy would be published here before any real product launch.',
     ],
   },

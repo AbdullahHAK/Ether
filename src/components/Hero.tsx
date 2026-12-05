@@ -93,7 +93,7 @@ export function Hero() {
             className="h-display mt-6 sm:mt-7"
             {...fadeUp(0.5)}
           >
-            Find your inner <span className="serif-accent text-silver pr-1 text-[1.08em]">frequency.</span>
+            Find your inner <span className="text-silver">frequency.</span>
           </motion.h1>
           <motion.p className="lead mt-6 max-w-[33rem] sm:mt-7" {...fadeUp(0.7)}>
             Make space for clearer thinking, deeper rest and more intentional living. Discover simple
@@ -125,7 +125,7 @@ export function Hero() {
             className="pointer-events-auto mx-auto flex flex-col items-center gap-3 rounded-full px-3 py-1 text-muted transition-colors hover:text-ink lg:mx-0"
             aria-label="Scroll to the ETHER philosophy"
           >
-            <span className="text-[0.65rem] font-semibold uppercase tracking-[0.32em]">Scroll</span>
+            <span className="text-[0.65rem] font-semibold uppercase tracking-[0.24em]">Scroll</span>
             <span className="scroll-cue__line" aria-hidden="true" />
           </a>
           <span className="meta hidden lg:block">No. 01 — The Inner Frequency</span>

@@ -18,7 +18,7 @@ export function FinalCTA() {
         <Reveal>
           <p className="eyebrow justify-center">Begin</p>
           <h2 id="final-title" className="h-section mx-auto mt-8 max-w-4xl !text-[var(--text-statement)] !leading-[1]">
-            Give your mind <span className="serif-accent text-silver">a little more room.</span>
+            Give your mind <span className="accent-tone text-silver">a little more room.</span>
           </h2>
           <p className="lead mx-auto mt-8 max-w-md">Your next moment of clarity can start with something small.</p>
           <div className="mt-11 flex justify-center">

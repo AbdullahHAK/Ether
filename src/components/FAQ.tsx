@@ -16,7 +16,7 @@ export function FAQ() {
           <div className="lg:sticky lg:top-32">
             <p className="eyebrow">09 — Questions</p>
             <h2 id="faq-title" className="h-section mt-8">
-              Good to <span className="serif-accent">know.</span>
+              Good to <span className="accent-tone">know.</span>
             </h2>
             <p className="body-copy mt-6 max-w-xs">
               Still wondering about something? Write to us at{' '}
@@ -49,7 +49,7 @@ export function FAQ() {
                       className="group flex w-full items-center justify-between gap-6 rounded-none py-6 text-left sm:py-7"
                     >
                       <span
-                        className={`text-[1.1rem] font-normal tracking-[-0.01em] transition-colors duration-300 sm:text-[1.3rem] ${
+                        className={`text-[1.1rem] font-medium tracking-[-0.015em] transition-colors duration-300 sm:text-[1.3rem] ${
                           isOpen ? 'text-ink' : 'text-ink-2 group-hover:text-ink'
                         }`}
                       >

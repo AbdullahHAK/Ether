@@ -30,7 +30,7 @@ export function Principles() {
         <Reveal className="max-w-4xl">
           <p className="eyebrow">07 — Principles</p>
           <h2 id="principles-title" className="h-section mt-8 !text-[var(--text-statement)] !leading-[1]">
-            Better isn&rsquo;t always <span className="serif-accent">louder.</span>
+            Better isn&rsquo;t always <span className="accent-tone">louder.</span>
           </h2>
         </Reveal>
 
@@ -45,9 +45,9 @@ export function Principles() {
               transition={{ duration: 1.1, delay: i * 0.08, ease }}
             >
               <span className="meta lg:col-span-1">0{i + 1}</span>
-              <h3 className="text-[clamp(2.4rem,1.4rem+4vw,5rem)] font-extralight leading-[1] tracking-[-0.045em] lg:col-span-7">
+              <h3 className="text-[clamp(2.4rem,1.4rem+4vw,5rem)] font-light leading-[1] tracking-[-0.045em] lg:col-span-7">
                 {p.lead}{' '}
-                <span className="font-serif italic tracking-[-0.02em] text-luminous transition-[text-shadow] duration-700 group-hover:[text-shadow:0_0_32px_rgba(181,217,208,0.55)]">
+                <span className="text-luminous transition-[text-shadow] duration-700 group-hover:[text-shadow:0_0_32px_rgba(181,217,208,0.55)]">
                   {p.rest}
                 </span>
               </h3>

@@ -38,7 +38,7 @@ export function ProductCatalog() {
           eyebrow="04 — The Collection"
           title={
             <>
-              A little more space for <span className="serif-accent">what matters.</span>
+              A little more space for <span className="accent-tone">what matters.</span>
             </>
           }
           lead="Five families of experiences, each designed around a different part of your day."
@@ -73,15 +73,15 @@ export function ProductCatalog() {
 
                   <div className="relative flex items-center justify-between p-7 sm:p-8">
                     <span className="meta">{p.kicker}</span>
-                    <span className="font-serif text-base italic text-muted">No. 0{i + 1}</span>
+                    <span className="text-[0.8rem] font-medium tabular-nums text-muted">No. 0{i + 1}</span>
                   </div>
 
                   <div className={`relative mt-auto p-7 pt-0 sm:p-8 sm:pt-0 ${large ? 'lg:max-w-[46%]' : ''}`}>
-                    <p className="text-[0.68rem] font-semibold uppercase tracking-[0.42em] text-accent" aria-hidden="true">
+                    <p className="text-[0.68rem] font-semibold uppercase tracking-[0.3em] text-accent" aria-hidden="true">
                       Ether
                     </p>
                     <h3
-                      className={`mt-2 font-light tracking-[-0.03em] ${
+                      className={`mt-2 font-medium tracking-[-0.03em] ${
                         large ? 'text-[clamp(2rem,1.4rem+2vw,3rem)] leading-[1.02]' : 'text-[1.65rem] leading-[1.1]'
                       }`}
                     >

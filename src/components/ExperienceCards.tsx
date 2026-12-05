@@ -29,7 +29,7 @@ export function ExperienceCards() {
             eyebrow="02 — Experiences"
             title={
               <>
-                Find your <span className="serif-accent">rhythm.</span>
+                Find your <span className="accent-tone">rhythm.</span>
               </>
             }
           />
@@ -62,7 +62,7 @@ export function ExperienceCards() {
                       kind={exp.id}
                       className="absolute inset-0 h-full w-full transition-transform duration-[1400ms] ease-[var(--ease-out)] group-hover:scale-[1.06]"
                     />
-                    <span className="meta absolute right-5 top-5 font-serif !text-base !normal-case !tracking-normal italic">
+                    <span className="meta absolute right-5 top-5 tabular-nums">
                       0{i + 1}
                     </span>
                   </div>
@@ -72,7 +72,7 @@ export function ExperienceCards() {
                       <span className="icon-badge">
                         <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
                       </span>
-                      <span className="text-[0.72rem] font-semibold uppercase tracking-[0.3em] text-accent">
+                      <span className="text-[0.72rem] font-semibold uppercase tracking-[0.22em] text-accent">
                         {exp.label}
                       </span>
                     </div>

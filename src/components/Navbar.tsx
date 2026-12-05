@@ -177,10 +177,10 @@ export function Navbar() {
                     <a
                       href={item.href}
                       onClick={() => setOpen(false)}
-                      className="flex items-baseline justify-between py-5 text-[2rem] font-light tracking-[-0.03em] text-ink"
+                      className="flex items-baseline justify-between py-5 text-[2rem] font-medium tracking-[-0.035em] text-ink"
                     >
                       {item.label}
-                      <span className="font-serif text-base italic text-muted">0{i + 1}</span>
+                      <span className="text-sm font-medium tabular-nums text-muted">0{i + 1}</span>
                     </a>
                   </motion.li>
                 ))}
@@ -190,7 +190,7 @@ export function Navbar() {
                   Begin Your Journey
                   <ArrowRight size={16} strokeWidth={1.8} className="btn-arrow" aria-hidden="true" />
                 </a>
-                <p className="mt-6 text-center font-serif text-lg italic text-muted">Find your inner frequency.</p>
+                <p className="mt-6 text-center text-sm tracking-[0.02em] text-muted">Find your inner frequency.</p>
               </div>
             </div>
           </motion.div>

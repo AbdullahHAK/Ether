@@ -37,7 +37,7 @@ export function HowItWorks() {
           align="center"
           title={
             <>
-              A simpler way to <span className="serif-accent">find your rhythm.</span>
+              A simpler way to <span className="accent-tone">find your rhythm.</span>
             </>
           }
         />
@@ -73,8 +73,8 @@ export function HowItWorks() {
               >
                 <OrbitalMarker index={i} />
                 <div className="md:mt-8">
-                  <p className="font-serif text-[2.6rem] italic leading-none text-luminous/80">{s.n}</p>
-                  <h3 className="mt-4 text-[0.8rem] font-semibold uppercase tracking-[0.28em] text-ink">{s.title}</h3>
+                  <p className="text-[2.6rem] font-light leading-none tracking-[-0.04em] tabular-nums text-luminous/80">{s.n}</p>
+                  <h3 className="mt-4 text-[0.78rem] font-semibold uppercase tracking-[0.2em] text-ink">{s.title}</h3>
                   <p className="body-copy mt-3 max-w-[19rem] md:mx-auto">{s.body}</p>
                 </div>
               </motion.li>

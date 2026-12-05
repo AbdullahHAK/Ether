@@ -72,7 +72,7 @@ Reference: [Vite: Deploying a static site](https://vite.dev/guide/static-deploy.
 | `ether-hero.webp` | Supplied original artwork, *Luminous Vortex Halo Silhouette* | Converted from PNG to WebP. Aspect ratio unchanged. |
 | `ether-halo-detail.webp`, `ether-silhouette.webp`, `ether-light-trails.webp` | Crops of the same supplied artwork | Used for the Journal and Principles sections so every image shares one grade. |
 | Orbital graphics, card visuals, logo mark, waveform | Original SVG, written in code | No third-party artwork. |
-| Manrope, Instrument Serif | [Google Fonts](https://fonts.google.com/) | SIL Open Font License 1.1 |
+| General Sans (the only typeface) | [Fontshare](https://www.fontshare.com/fonts/general-sans) by Indian Type Foundry | ITF Free Font License: free for personal and commercial use. Served from the Fontshare CDN. |
 | UI icons | [Lucide](https://lucide.dev/) | ISC License |
 | Instagram, TikTok, YouTube, Spotify marks | [Simple Icons](https://simpleicons.org/) | CC0. The brand marks remain trademarks of their owners; follow each brand's guidelines. |
 
