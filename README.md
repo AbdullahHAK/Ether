@@ -38,7 +38,9 @@ src/
   styles/            tokens.css (design tokens) · globals.css · animations.css
 public/
   images/            Hero + crops derived from it (WebP)
-  icons/             Favicon / logo mark
+  icons/             Favicon (SVG + PNG fallback), Apple touch icon, PWA icons
+  manifest.webmanifest
+design/              Full-resolution app-icon source (not deployed)
 ```
 
 ### Editing content
