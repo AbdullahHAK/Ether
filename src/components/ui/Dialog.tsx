@@ -65,7 +65,7 @@ export function Dialog({ open, onClose, title, hideTitle, eyebrow, children, siz
       window.clearTimeout(t)
       document.removeEventListener('keydown', onKey)
       html.style.overflow = prevOverflow
-      lastFocused.current?.focus?.()
+      lastFocused.current?.focus?.({ preventScroll: true })
     }
   }, [open])
 

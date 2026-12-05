@@ -398,3 +398,11 @@ html {
     mask-composite: intersect;
   }
 }
+
+/* Catalog cards highlight when reached from an "Explore" link. */
+.product-card:target {
+  border-color: rgba(181, 217, 208, 0.5);
+  box-shadow:
+    0 0 0 1px rgba(181, 217, 208, 0.2),
+    0 0 80px -10px rgba(181, 217, 208, 0.22);
+}
