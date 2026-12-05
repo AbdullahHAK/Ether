@@ -13,6 +13,8 @@ export const site = {
     'ETHER is a mental wellness and performance concept helping people build healthier relationships with focus, rest, sleep and everyday clarity.',
   /** Placeholder — uses the reserved `.example` domain so it can never reach a real inbox. */
   contactEmail: 'hello@ether.example',
+  /** Site credit shown in the footer. */
+  creator: { name: 'Abdullah', href: 'https://github.com/AbdullahHAK' },
 } as const
 
 export type NavItem = { label: string; href: `#${string}` }

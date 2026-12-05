@@ -83,6 +83,10 @@ Reference: [Vite: Deploying a static site](https://vite.dev/guide/static-deploy.
 
 The three Journal photos come from Unsplash and are graded through a gradient map (shadows `#030908`, midtones forest and sage, highlights `#F0F3EF`) so they match the hero. Check the rights to the supplied hero artwork, and to any images you add later, before any commercial use.
 
+## Credits
+
+Designed and built by **Abdullah** ([@AbdullahHAK](https://github.com/AbdullahHAK)).
+
 ## Disclaimer
 
 ETHER content is for general wellbeing only. It is not medical, psychological or therapeutic advice, and it is not a substitute for professional care.

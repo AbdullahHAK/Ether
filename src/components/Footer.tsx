@@ -96,9 +96,21 @@ export function Footer() {
         </p>
 
         <div className="relative flex flex-col gap-5 border-t border-line py-8 text-[0.8rem] text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {year} ETHER. A design concept — not a clinical service.
-          </p>
+          <div className="flex flex-col gap-1.5">
+            <p>© {year} ETHER. A design concept — not a clinical service.</p>
+            <p>
+              Designed &amp; built by{' '}
+              <a
+                href={site.creator.href}
+                target="_blank"
+                rel="noopener noreferrer author"
+                className="font-medium text-ink-2 underline decoration-line-strong underline-offset-4 transition-colors hover:text-ink hover:decoration-luminous"
+              >
+                {site.creator.name}
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </p>
+          </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             {legalDocs.map((d) => (
               <button
