@@ -212,8 +212,10 @@ export function BreathingExperience() {
                     {centerLabel(status, phase)}
                   </motion.p>
                 </AnimatePresence>
-                <p className="mt-3 h-5 text-[0.72rem] font-semibold uppercase tracking-[0.3em] text-ink-2 tabular-nums">
-                  {status === 'running' && `${phaseCount}`}
+                <p className="mt-3 h-6 text-[0.72rem] font-semibold uppercase tracking-[0.3em] text-ink-2 tabular-nums">
+                  {status === 'running' && (
+                    <span className="text-[1.05rem] tracking-[0.1em] text-ink">{phaseCount}</span>
+                  )}
                   {status === 'idle' && '60 seconds'}
                   {status === 'paused' && `${formatTime(remainingSeconds)} left`}
                   {status === 'complete' && 'One minute, well spent'}

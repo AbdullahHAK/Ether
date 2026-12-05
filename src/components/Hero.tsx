@@ -29,7 +29,7 @@ export function Hero() {
     >
       {/* ---------- Photograph ---------- */}
       <motion.div
-        className="hero-media absolute inset-x-0 top-0 -z-10 h-[80%] sm:h-[88%] lg:inset-y-0 lg:left-[12%] lg:right-0 lg:h-auto"
+        className="hero-media absolute inset-x-0 top-0 -z-10 h-[64%] sm:h-[88%] lg:inset-y-0 lg:left-[12%] lg:right-0 lg:h-auto"
         style={{ y: imgY }}
       >
         <motion.picture
@@ -45,7 +45,7 @@ export function Hero() {
             height={941}
             fetchPriority="high"
             decoding="async"
-            className="h-full w-full object-cover object-[50%_30%] lg:object-[50%_40%]"
+            className="h-full w-full object-cover object-[50%_22%] sm:object-[50%_30%] lg:object-[50%_40%]"
           />
         </motion.picture>
       </motion.div>
@@ -66,7 +66,7 @@ export function Hero() {
         />
         {/* bottom dissolve into the page canvas */}
         <div
-          className="absolute inset-x-0 bottom-0 h-[62%] lg:h-[46%]"
+          className="absolute inset-x-0 bottom-0 h-[72%] sm:h-[62%] lg:h-[46%]"
           style={{
             background:
               'linear-gradient(180deg, rgba(6,20,17,0) 0%, rgba(6,20,17,0.55) 38%, rgba(6,20,17,0.9) 70%, #061411 100%)',

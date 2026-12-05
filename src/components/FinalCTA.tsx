@@ -11,7 +11,7 @@ export function FinalCTA() {
           className="anim-drift absolute h-[520px] w-[900px] max-w-none rounded-[50%] blur-3xl"
           style={{ background: 'radial-gradient(closest-side, rgba(181,217,208,0.16), rgba(181,217,208,0))' }}
         />
-        <Orbit className="w-[1100px] max-w-none opacity-60 sm:w-[1200px]" rings={8} tilt={0.26} animated core />
+        <Orbit className="w-[1100px] max-w-none opacity-35 sm:w-[1200px] sm:opacity-60" rings={8} tilt={0.26} animated core />
       </div>
 
       <div className="container-ether relative text-center">

@@ -37,7 +37,7 @@ export function Philosophy() {
       {/* ambient light + orbit rising out of the hero */}
       <div className="ambient -top-40 right-[-10%] h-[620px] w-[620px]" aria-hidden="true" />
       <Orbit
-        className="pointer-events-none absolute -top-[18%] right-[-30%] w-[880px] max-w-none opacity-35 sm:right-[-18%] lg:-top-[26%] lg:right-[-8%] lg:w-[980px]"
+        className="pointer-events-none absolute -top-[18%] right-[-30%] w-[880px] max-w-none opacity-20 sm:right-[-18%] sm:opacity-35 lg:-top-[26%] lg:right-[-8%] lg:w-[980px]"
         rings={7}
         tilt={0.3}
         animated

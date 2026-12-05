@@ -61,17 +61,9 @@ export function ProductCatalog() {
                   style={{ background: `${light[p.visual]}, linear-gradient(180deg, rgba(23,45,39,0.5), rgba(16,35,31,0.22))` }}
                 >
                   <div
-                    className={`pointer-events-none absolute ${
-                      large ? 'inset-y-0 right-0 w-full lg:w-[62%]' : 'inset-x-0 top-0 h-[62%]'
+                    className={`pointer-events-none absolute inset-x-0 top-0 h-[62%] ${
+                      large ? 'mask-fade-feature lg:inset-y-0 lg:left-auto lg:right-0 lg:h-full lg:w-[62%]' : 'mask-fade-b'
                     }`}
-                    style={{
-                      maskImage: large
-                        ? 'linear-gradient(90deg, transparent 0%, #000 35%)'
-                        : 'linear-gradient(180deg, #000 45%, transparent 100%)',
-                      WebkitMaskImage: large
-                        ? 'linear-gradient(90deg, transparent 0%, #000 35%)'
-                        : 'linear-gradient(180deg, #000 45%, transparent 100%)',
-                    }}
                   >
                     <AbstractVisual
                       kind={p.visual}
