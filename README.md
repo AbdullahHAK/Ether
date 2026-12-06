@@ -1,5 +1,7 @@
 # ETHER — Find your inner frequency.
 
+**Live site → [abdullahhak.github.io/Ether](https://abdullahhak.github.io/Ether/)**
+
 A one-page website for **ETHER**, a fictional mental wellness and performance brand. It's built as a portfolio piece and designed to be read as one continuous scroll: a cinematic hero photograph whose orbital halo shows up again across the page as light, rings and type.
 
 > ETHER is a **design concept**. It is not a real product or a clinical service. Prices, products and social links are placeholders.
